@@ -1,193 +1,80 @@
-
 <div align="center">
-<img width="2172" height="724" alt="Logotipos neón AudioLight y PinkTara" src="https://github.com/user-attachments/assets/35f8f7c6-f351-403e-97c3-478c054d453b" />
+
+<img width="100%" alt="AudioLight Manager" src="https://github.com/user-attachments/assets/35f8f7c6-f351-403e-97c3-478c054d453b" />
 
 # 🎧 AudioLight Manager
 
 ### Your sound. Your brightness. Your rules.
 
-![Version](https://img.shields.io/badge/Version-1.0.0_Beta.2-ff69b4?style=for-the-badge)
-![Windows](https://img.shields.io/badge/WINDOWS-10%20%2F%2011-0078D4?style=for-the-badge)
-![Portable](https://img.shields.io/badge/PORTABLE-YES-ff69b4?style=for-the-badge)
-![Price](https://img.shields.io/badge/PRICE-FREE-ff69b4?style=for-the-badge)
+[![Download](https://img.shields.io/badge/%E2%AC%87%20Download-AudioLight_Manager-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases)
+
+![Version](https://img.shields.io/github/v/release/PinkTaraStudio/AudioLight-Manager?include_prereleases&style=for-the-badge&color=ff69b4&label=Version)
+![Windows](https://img.shields.io/badge/Windows-11-0078D4?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/PinkTaraStudio/AudioLight-Manager/total?style=for-the-badge&logo=github&logoColor=white&color=ff69b4&label=Downloads&cacheSeconds=3600)
 
-**Developed by PinkTara Studio 🐾**
-
-*Small apps, big ideas.*
-
- <b>💡 The Story Behind AudioLight Manager</b>
-
-The idea for AudioLight Manager came from a personal need. I wanted a simple and convenient application that combined two essential Windows features: audio management and screen brightness control.
-Instead of using multiple programs or constantly opening Windows settings, I wanted everything to be accessible from one place, directly from the system tray, next to the Windows clock.
-I also wanted to control the volume of individual applications, choose different audio output devices, and adjust the brightness of my monitor and projector without unnecessary complications.
-Another important aspect was customization. I wanted users to be able to choose their own colors, themes and appearance, making the application feel like part of their personal desktop setup.
-With the help of artificial intelligence, I turned this personal idea into a real application and decided to share it with everyone, completely free and without advertisements.
-AudioLight Manager is the first project from PinkTara Studio, an independent creative project focused on developing useful, accessible and customizable applications.
-This is just the beginning of a journey full of new ideas and future projects.
-
-![Languages](https://img.shields.io/badge/Languages-6-ff69b4?style=for-the-badge)
-[![Download for Windows 11](https://img.shields.io/badge/⬇_Download-Windows_11_x64-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/1.0.0/AudioLight-Manager-1.0.0-Beta.2-Windows-11-x64.zip)
-![Downloads](https://img.shields.io/github/downloads/PinkTaraStudio/AudioLight-Manager/total?style=for-the-badge&color=ff1493&label=Downloads)
-[![Download for Windows 10](https://img.shields.io/badge/⬇_Download-Windows_10_x64_Beta-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/v0.9.3/AudioLight-Manager-1.0.0-Beta.2-Windows10-Test-x64.zip)
+**English** · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt.md) · [简体中文](README.zh.md)
 
 </div>
 
----
+**All your Windows sound and the brightness of your screens, in one place.** Speakers, headphones, microphone, the volume of each app, monitors and projectors. One click next to the clock, and no more digging through Windows settings.
 
-## 🇬🇧 English
+![AudioLight Manager](docs/home.png)
 
-AudioLight Manager is a free and customizable Windows application that brings audio and screen brightness controls together in one place.
+## ✨ What it does
 
-Developed with the help of artificial intelligence.
+- **Sound outputs.** Switch between speakers and headphones and set the main volume.
+- **Sound inputs.** Choose your microphone, set its level and mute it.
+- **Each app separately.** Its own volume and its own output: music on the speakers, voice chat on your headphones.
+- **Screen brightness.** Change the real brightness of your monitor, or dim the picture on screens and projectors that do not allow it.
+- **Widget next to the clock.** The essentials, one click away.
+- **Profiles.** Save everything how you like it for gaming, movies or night time, with an optional keyboard shortcut.
+- **Your style.** Dark, light and glass themes, ready-made palettes and your own colors.
+- **Private.** Works offline, with no account and no ads.
 
-### ✨ Features
+## 📸 What it looks like
 
-- 🔊 Master volume control.
-- 🎚️ Individual application volume mixer.
-- 🎧 Audio output selection for each application.
-- ☀️ Monitor brightness control.
-- 🌙 Software dimming for compatible screens and projectors.
-- 🎮 Custom profiles for gaming, movies, music and more.
-- 🎨 Customizable colors, themes and appearance.
-- 📦 Portable application — no installation required.
-- 💗 Completely free and ad-free.
-- 🌍 Available in English, Spanish, Portuguese, French, German and Simplified Chinese.
+| | |
+|---|---|
+| ![App mixer](docs/mixer.png) | ![Displays](docs/displays.png) |
+| ![Themes](docs/themes.png) | <img src="docs/widget.png" alt="Widget" width="300"> |
 
-### 📥 Download
+## 📥 How to use it
 
-[![Download for Windows 11](https://img.shields.io/badge/Download-Windows_11_x64-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/1.0.0/AudioLight-Manager-1.0.0-Beta.2-Windows-11-x64.zip)
-[![Download for Windows 10](https://img.shields.io/badge/⬇_Download-Windows_10_x64_Beta-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/v0.9.3/AudioLight-Manager-1.0.0-Beta.2-Windows10-Test-x64.zip)
-[Release notes](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/tag/v0.9.2)
+1. Open [**Releases**](https://github.com/PinkTaraStudio/AudioLight-Manager/releases) and download the ZIP at the top.
+2. Extract the whole folder.
+3. Open **AudioLight Manager.exe**. There is nothing to install.
 
+The app is not digitally signed, so Windows SmartScreen may show a warning the first time.
 
-Available once the beta release is published.
+## 💻 Requirements
 
-### 💻 System requirements
+- Windows 11 (64-bit).
+- For Windows 10 (22H2) there is a separate, older test version in Releases.
+- Changing the real brightness needs a monitor with DDC/CI. On other screens the app dims the picture instead.
 
-- Windows 11.
-- Windows 10 compatibility has not been tested yet.
-- Hardware brightness control depends on monitor compatibility.
+## 🌍 Languages
 
-### 🐞 Feedback
+English, Spanish, German, French, Portuguese and Simplified Chinese. Change it from the top of the window.
 
-This application is currently in beta. Feedback, suggestions and bug reports are welcome!
+## 💡 The story
 
----
+I wanted to control my sound and my screens from a single place, without opening three different programs, and to have it in my own colors. With the help of artificial intelligence, that idea became a real app, and I decided to share it for free. It is the first project from PinkTara Studio.
 
-## 🇪🇸 Español
+## 🐞 Ideas or problems?
 
-AudioLight Manager es una aplicación gratuita y personalizable para Windows que reúne el control del sonido y del brillo de las pantallas en un solo lugar.
+Tell me in [Issues](https://github.com/PinkTaraStudio/AudioLight-Manager/issues). Every suggestion helps!
 
-Desarrollada con la ayuda de inteligencia artificial.
+## 📄 License
 
-### ✨ Características
-
-- 🔊 Control del volumen general.
-- 🎚️ Mezclador de volumen por aplicación.
-- 🎧 Selección de salida de audio por aplicación.
-- ☀️ Control del brillo de monitores.
-- 🌙 Atenuación por software para pantallas y proyectores compatibles.
-- 🎮 Perfiles personalizados para juegos, películas, música y más.
-- 🎨 Personalización de colores, temas y apariencia.
-- 📦 Aplicación portátil, sin necesidad de instalación.
-- 💗 Completamente gratuita y sin publicidad.
-- 🌍 Disponible en español, inglés, portugués, francés, alemán y chino simplificado.
-
-### 📥 Descarga
-
-[![Download for Windows 11](https://img.shields.io/badge/Download-Windows_11_x64-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/1.0.0/AudioLight-Manager-1.0.0-Beta.2-Windows-11-x64.zip)
-[![Download for Windows 10](https://img.shields.io/badge/⬇_Download-Windows_10_x64_Beta-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/v0.9.3/AudioLight-Manager-1.0.0-Beta.2-Windows10-Test-x64.zip)
-· [Notas de la versión](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/tag/v0.9.2)
-
-
-Disponible cuando se publique la beta.
-
-### 💻 Requisitos del sistema
-
-- Windows 11.
-- Compatibilidad con Windows 10 pendiente de comprobar.
-- El control de brillo por hardware depende de la compatibilidad del monitor.
-
-### 🐞 Opiniones y sugerencias
-
-La aplicación está actualmente en fase beta. ¡Todas las sugerencias y los informes de errores son bienvenidos!
-
----
-
-## 🇩🇪 Deutsch
-
-AudioLight Manager ist eine kostenlose und individuell anpassbare Windows-Anwendung, die Audio- und Bildschirmhelligkeitseinstellungen an einem Ort vereint.
-
-Entwickelt mithilfe künstlicher Intelligenz.
-
-### ✨ Funktionen
-
-- 🔊 Steuerung der Gesamtlautstärke.
-- 🎚️ Lautstärkemixer für einzelne Anwendungen.
-- 🎧 Auswahl des Audioausgabegeräts pro Anwendung.
-- ☀️ Steuerung der Monitorhelligkeit.
-- 🌙 Software-Dimmung für kompatible Bildschirme und Projektoren.
-- 🎮 Individuelle Profile für Gaming, Filme, Musik und mehr.
-- 🎨 Anpassbare Farben, Designs und Benutzeroberfläche.
-- 📦 Portable Anwendung — keine Installation erforderlich.
-- 💗 Komplett kostenlos und werbefrei.
-- 🌍 Verfügbar auf Deutsch, Englisch, Spanisch, Portugiesisch, Französisch und vereinfachtem Chinesisch.
-
-### 📥 Download
-
-[![Download for Windows 11](https://img.shields.io/badge/⬇_Download-Windows_11_x64_Beta-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/1.0.0/AudioLight-Manager-1.0.0-Beta.2-Windows-11-x64.zip)
-[![Download for Windows 10](https://img.shields.io/badge/⬇_Download-Windows_10_x64_Beta-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/download/v0.9.3/AudioLight-Manager-1.0.0-Beta.2-Windows10-Test-x64.zip)
-· [Versionshinweise](https://github.com/PinkTaraStudio/AudioLight-Manager/releases/tag/v0.9.2)
-
-
-Verfügbar nach Veröffentlichung der Beta.
-
-### 💻 Systemanforderungen
-
-- Windows 11.
-- Die Kompatibilität mit Windows 10 wurde noch nicht getestet.
-- Die Hardware-Helligkeitssteuerung hängt von der Kompatibilität des Monitors ab.
-
-### 🐞 Feedback
-
-Die Anwendung befindet sich derzeit in der Beta-Phase. Feedback, Verbesserungsvorschläge und Fehlermeldungen sind willkommen!
-
----
-
-## 📸 Screenshots
-
-<img width="1672" height="941" alt="AudioLight Manager_ Control Total del Sonido" src="https://github.com/user-attachments/assets/8f6a7b98-604c-425b-8478-dab9c567725a" />
-
----
-
-## 📝 Version history
-
-### v0.9.2 Beta
-
-- Audio and volume management.
-- Individual application audio controls.
-- Monitor and projector brightness management.
-- Custom profiles.
-- Appearance customization.
-- Multilingual interface.
-- Portable application.
+Free to use, for personal and commercial purposes. You may share the original package, but not sell it or distribute modified versions. See [LICENSE](LICENSE.txt).
 
 ---
 
 <div align="center">
 
-## 🐾 PinkTara Studio
+**Developed by PinkTara Studio 🐾**
 
-**Small apps, big ideas.**
-
-*Pequeñas aplicaciones, grandes ideas.*
-
-*Kleine Apps, große Ideen.*
-
-💗 Free software · Customization · Creativity
-
-Made with love and AI.
+*Small apps, big ideas. Made with love and AI.*
 
 © 2026 PinkTara Studio
 
